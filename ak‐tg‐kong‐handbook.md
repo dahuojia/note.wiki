@@ -52,5 +52,12 @@
 <img width="2524" height="1428" alt="image" src="https://github.com/user-attachments/assets/1f563a94-878b-4b34-8a09-61849192cf17" />
 图27
 <img width="2524" height="1424" alt="image" src="https://github.com/user-attachments/assets/15821d39-7fd0-4f58-8df1-a6d533c3e9b8" />
+图28
+<img width="2674" height="1340" alt="image" src="https://github.com/user-attachments/assets/adc5c1e8-cfaf-452c-afdf-d731428e93e2" />
+图29
+<img width="2694" height="1344" alt="image" src="https://github.com/user-attachments/assets/732b1920-016c-4be6-ae2a-73120e4e97db" />
+图30
+<img width="2712" height="1252" alt="image" src="https://github.com/user-attachments/assets/cfd0a40e-7f3c-4216-97c2-c25d64659ef6" />
+
 
 
